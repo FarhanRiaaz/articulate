@@ -4,6 +4,7 @@ A real-time collaborative drawing application with offline support, AI-powered s
 
 ## 🎨 Features
 
+
 ### Core Drawing Features
 
 - **Real-time Collaborative Drawing**: Multiple users can draw simultaneously on the same canvas
